@@ -1,0 +1,14 @@
+langchain-groq
+langchain-core
+langchain-community
+tavily-python
+langgraph
+langgraph-checkpoint-sqlite
+pydantic
+fastapi
+uvicorn[standard]
+streamlit
+requests
+python-dotenv
+pytest
+
