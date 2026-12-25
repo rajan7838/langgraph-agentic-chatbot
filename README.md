@@ -30,3 +30,10 @@ agentic-chatbot/
 ├── docker-compose.yml
 ├── requirements.txt
 └── README.md
+
+Component	URL
+Live Demo (Streamlit UI)	https://langgraph-agentic-chatbot-earx2diar2gh6yxg2spacp.streamlit.app/
+Backend API (Render)	https://langgraph-agentic-chatbot-p1wh.onrender.com
+API Health Check	https://langgraph-agentic-chatbot-p1wh.onrender.com/health
+API Docs (Swagger)	https://langgraph-agentic-chatbot-p1wh.onrender.com/docs
+GitHub Repo	https://github.com/rajan7838/langgraph-agentic-chatbot
